@@ -1,0 +1,348 @@
+2025-12-27T07:46:41.686Z  INFO 12256 --- [main] c.e.springapp.SpringappApplicationTests  : Starting SpringappApplicationTests using Java 17.0.17 with PID 12256 (started by coder in /home/coder/project/workspace/springapp)
+2025-12-27T07:46:41.688Z  INFO 12256 --- [main] c.e.springapp.SpringappApplicationTests  : No active profile set, falling back to 1 default profile: "default"
+2025-12-27T07:46:42.181Z  INFO 12256 --- [main] .s.d.r.c.RepositoryConfigurationDelegate : Bootstrapping Spring Data JPA repositories in DEFAULT mode.
+2025-12-27T07:46:42.229Z  INFO 12256 --- [main] .s.d.r.c.RepositoryConfigurationDelegate : Finished Spring Data repository scanning in 40 ms. Found 5 JPA repository interfaces.
+2025-12-27T07:46:42.586Z  INFO 12256 --- [main] o.hibernate.jpa.internal.util.LogHelper  : HHH000204: Processing PersistenceUnitInfo [name: default]
+2025-12-27T07:46:42.616Z  INFO 12256 --- [main] org.hibernate.Version                    : HHH000412: Hibernate ORM core version 6.6.36.Final
+2025-12-27T07:46:42.638Z  INFO 12256 --- [main] o.h.c.internal.RegionFactoryInitiator    : HHH000026: Second-level cache disabled
+2025-12-27T07:46:42.820Z  INFO 12256 --- [main] o.s.o.j.p.SpringPersistenceUnitInfo      : No LoadTimeWeaver setup: ignoring JPA class transformer
+2025-12-27T07:46:42.839Z  INFO 12256 --- [main] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Starting...
+2025-12-27T07:46:43.035Z  INFO 12256 --- [main] com.zaxxer.hikari.pool.HikariPool        : HikariPool-1 - Added connection com.mysql.cj.jdbc.ConnectionImpl@2d801d8
+2025-12-27T07:46:43.036Z  INFO 12256 --- [main] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Start completed.
+2025-12-27T07:46:43.052Z  WARN 12256 --- [main] org.hibernate.orm.deprecation            : HHH90000025: MySQL8Dialect does not need to be specified explicitly using 'hibernate.dialect' (remove the property setting and it will be selected by default)
+2025-12-27T07:46:43.053Z  WARN 12256 --- [main] org.hibernate.orm.deprecation            : HHH90000026: MySQL8Dialect has been deprecated; use org.hibernate.dialect.MySQLDialect instead
+2025-12-27T07:46:43.068Z  INFO 12256 --- [main] org.hibernate.orm.connections.pooling    : HHH10001005: Database info:
+	Database JDBC URL [Connecting through datasource 'HikariDataSource (HikariPool-1)']
+	Database driver: undefined/unknown
+	Database version: 8.0
+	Autocommit mode: undefined/unknown
+	Isolation level: undefined/unknown
+	Minimum pool size: undefined/unknown
+	Maximum pool size: undefined/unknown
+2025-12-27T07:46:43.690Z  INFO 12256 --- [main] o.h.e.t.j.p.i.JtaPlatformInitiator       : HHH000489: No JTA platform available (set 'hibernate.transaction.jta.platform' to enable JTA platform integration)
+2025-12-27T07:46:43.908Z  INFO 12256 --- [main] j.LocalContainerEntityManagerFactoryBean : Initialized JPA EntityManagerFactory for persistence unit 'default'
+2025-12-27T07:46:44.269Z  INFO 12256 --- [main] o.s.d.j.r.query.QueryEnhancerFactory     : Hibernate is in classpath; If applicable, HQL parser will be used.
+2025-12-27T07:46:44.712Z  WARN 12256 --- [main] JpaBaseConfiguration$JpaWebConfiguration : spring.jpa.open-in-view is enabled by default. Therefore, database queries may be performed during view rendering. Explicitly configure spring.jpa.open-in-view to disable this warning
+2025-12-27T07:46:45.131Z  INFO 12256 --- [main] o.s.b.t.m.w.SpringBootMockServletContext : Initializing Spring TestDispatcherServlet ''
+2025-12-27T07:46:45.132Z  INFO 12256 --- [main] o.s.t.web.servlet.TestDispatcherServlet  : Initializing Servlet ''
+2025-12-27T07:46:45.132Z  INFO 12256 --- [main] o.s.t.web.servlet.TestDispatcherServlet  : Completed initialization in 0 ms
+2025-12-27T07:46:45.155Z  INFO 12256 --- [main] c.e.springapp.SpringappApplicationTests  : Started SpringappApplicationTests in 3.697 seconds (process running for 4.476)
+2025-12-27T07:46:45.672Z  WARN 12256 --- [main] .w.s.m.s.DefaultHandlerExceptionResolver : Resolved [org.springframework.http.converter.HttpMessageNotReadableException: Required request body is missing: public org.springframework.http.ResponseEntity<?> com.examly.springapp.controller.CategoryController.createC(com.examly.springapp.model.Category)]
+2025-12-27T07:46:45.684Z  INFO 12256 --- [main] com.examly.springapp.aop.LoggingAspect   : Hiih
+2025-12-27T07:46:45.758Z  INFO 12256 --- [main] com.examly.springapp.aop.LoggingAspect   : Hello
+2025-12-27T07:46:45.835Z  INFO 12256 --- [main] com.examly.springapp.aop.LoggingAspect   : Hiih
+2025-12-27T07:46:45.875Z  INFO 12256 --- [main] com.examly.springapp.aop.LoggingAspect   : Hello
+2025-12-27T07:46:45.910Z  INFO 12256 --- [main] com.examly.springapp.aop.LoggingAspect   : Hiih
+2025-12-27T07:46:45.915Z  INFO 12256 --- [main] com.examly.springapp.aop.LoggingAspect   : Hello
+2025-12-27T07:46:45.923Z  INFO 12256 --- [main] com.examly.springapp.aop.LoggingAspect   : Hiih
+2025-12-27T07:46:45.930Z  INFO 12256 --- [main] com.examly.springapp.aop.LoggingAspect   : Hello
+2025-12-27T07:46:45.936Z  INFO 12256 --- [main] com.examly.springapp.aop.LoggingAspect   : Hiih
+2025-12-27T07:46:45.968Z  INFO 12256 --- [main] com.examly.springapp.aop.LoggingAspect   : Hello
+2025-12-27T07:46:45.974Z  INFO 12256 --- [main] com.examly.springapp.aop.LoggingAspect   : Hiih
+2025-12-27T07:46:45.980Z  INFO 12256 --- [main] com.examly.springapp.aop.LoggingAspect   : Hello
+2025-12-27T07:46:45.983Z  WARN 12256 --- [main] ration$PageModule$WarningLoggingModifier : Serializing PageImpl instances as-is is not supported, meaning that there is no guarantee about the stability of the resulting JSON structure!
+	For a stable JSON structure, please use Spring Data's PagedModel (globally via @EnableSpringDataWebSupport(pageSerializationMode = VIA_DTO))
+	or Spring HATEOAS and Spring Data's PagedResourcesAssembler as documented in https://docs.spring.io/spring-data/commons/reference/repositories/core-extensions.html#core.web.pageables.
+
+2025-12-27T07:46:45.996Z  INFO 12256 --- [main] com.examly.springapp.aop.LoggingAspect   : Hiih
+2025-12-27T07:46:46.002Z  INFO 12256 --- [main] com.examly.springapp.aop.LoggingAspect   : Hello
+2025-12-27T07:46:46.007Z  INFO 12256 --- [main] com.examly.springapp.aop.LoggingAspect   : Hiih
+2025-12-27T07:46:46.009Z  INFO 12256 --- [main] com.examly.springapp.aop.LoggingAspect   : Hello
+2025-12-27T07:46:46.016Z  INFO 12256 --- [main] com.examly.springapp.aop.LoggingAspect   : Hiih
+2025-12-27T07:46:46.019Z  INFO 12256 --- [main] com.examly.springapp.aop.LoggingAspect   : Hello
+2025-12-27T07:46:46.024Z  INFO 12256 --- [main] com.examly.springapp.aop.LoggingAspect   : Hiih
+2025-12-27T07:46:46.027Z  INFO 12256 --- [main] com.examly.springapp.aop.LoggingAspect   : Hello
+2025-12-27T07:46:46.031Z  INFO 12256 --- [main] com.examly.springapp.aop.LoggingAspect   : Hiih
+2025-12-27T07:46:46.034Z  INFO 12256 --- [main] com.examly.springapp.aop.LoggingAspect   : Hello
+2025-12-27T07:46:46.041Z  INFO 12256 --- [main] com.examly.springapp.aop.LoggingAspect   : Hiih
+2025-12-27T07:46:46.046Z  INFO 12256 --- [main] com.examly.springapp.aop.LoggingAspect   : Hello
+2025-12-27T07:46:46.054Z  INFO 12256 --- [main] com.examly.springapp.aop.LoggingAspect   : Hiih
+2025-12-27T07:46:46.060Z  INFO 12256 --- [main] com.examly.springapp.aop.LoggingAspect   : Hello
+2025-12-27T07:46:46.066Z  INFO 12256 --- [main] com.examly.springapp.aop.LoggingAspect   : Hiih
+2025-12-27T07:46:46.068Z  INFO 12256 --- [main] com.examly.springapp.aop.LoggingAspect   : Hello
+2025-12-27T07:46:46.074Z  INFO 12256 --- [main] com.examly.springapp.aop.LoggingAspect   : Hiih
+2025-12-27T07:46:46.082Z  INFO 12256 --- [main] com.examly.springapp.aop.LoggingAspect   : Hello
+2025-12-27T07:46:46.088Z  INFO 12256 --- [main] com.examly.springapp.aop.LoggingAspect   : Hiih
+2025-12-27T07:46:46.092Z  INFO 12256 --- [main] com.examly.springapp.aop.LoggingAspect   : Hello
+2025-12-27T07:46:46.098Z  INFO 12256 --- [main] com.examly.springapp.aop.LoggingAspect   : Hiih
+2025-12-27T07:46:46.101Z  INFO 12256 --- [main] com.examly.springapp.aop.LoggingAspect   : Hello
+2025-12-27T07:46:46.106Z  INFO 12256 --- [main] com.examly.springapp.aop.LoggingAspect   : Hiih
+2025-12-27T07:46:46.108Z  INFO 12256 --- [main] com.examly.springapp.aop.LoggingAspect   : Hello
+2025-12-27T07:46:46.113Z  INFO 12256 --- [main] com.examly.springapp.aop.LoggingAspect   : Hiih
+2025-12-27T07:46:46.124Z  INFO 12256 --- [main] com.examly.springapp.aop.LoggingAspect   : Hello
+2025-12-27T07:46:46.131Z  INFO 12256 --- [main] com.examly.springapp.aop.LoggingAspect   : Hiih
+2025-12-27T07:46:46.139Z  INFO 12256 --- [main] com.examly.springapp.aop.LoggingAspect   : Hello
+2025-12-27T07:46:46.145Z  INFO 12256 --- [main] com.examly.springapp.aop.LoggingAspect   : Hiih
+2025-12-27T07:46:46.149Z  INFO 12256 --- [main] com.examly.springapp.aop.LoggingAspect   : Hello
+2025-12-27T07:46:46.154Z  INFO 12256 --- [main] com.examly.springapp.aop.LoggingAspect   : Hiih
+2025-12-27T07:46:46.157Z  INFO 12256 --- [main] com.examly.springapp.aop.LoggingAspect   : Hello
+2025-12-27T07:46:46.162Z  INFO 12256 --- [main] com.examly.springapp.aop.LoggingAspect   : Hiih
+2025-12-27T07:46:46.164Z  INFO 12256 --- [main] com.examly.springapp.aop.LoggingAspect   : Hello
+2025-12-27T07:46:46.169Z  INFO 12256 --- [main] com.examly.springapp.aop.LoggingAspect   : Hiih
+2025-12-27T07:46:46.172Z  INFO 12256 --- [main] com.examly.springapp.aop.LoggingAspect   : Hello
+2025-12-27T07:46:46.177Z  INFO 12256 --- [main] com.examly.springapp.aop.LoggingAspect   : Hiih
+2025-12-27T07:46:46.179Z  INFO 12256 --- [main] com.examly.springapp.aop.LoggingAspect   : Hello
+2025-12-27T07:46:46.221Z  INFO 12256 --- [SpringApplicationShutdownHook] j.LocalContainerEntityManagerFactoryBean : Closing JPA EntityManagerFactory for persistence unit 'default'
+2025-12-27T07:46:46.224Z  INFO 12256 --- [SpringApplicationShutdownHook] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Shutdown initiated...
+2025-12-27T07:46:46.230Z  INFO 12256 --- [SpringApplicationShutdownHook] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Shutdown completed.
+2025-12-27T08:55:01.704Z  INFO 624 --- [main] c.e.springapp.SpringappApplicationTests  : Starting SpringappApplicationTests using Java 17.0.17 with PID 624 (started by coder in /home/coder/project/workspace/springapp)
+2025-12-27T08:55:01.726Z  INFO 624 --- [main] c.e.springapp.SpringappApplicationTests  : No active profile set, falling back to 1 default profile: "default"
+2025-12-27T08:55:02.886Z  INFO 624 --- [main] .s.d.r.c.RepositoryConfigurationDelegate : Bootstrapping Spring Data JPA repositories in DEFAULT mode.
+2025-12-27T08:55:02.980Z  INFO 624 --- [main] .s.d.r.c.RepositoryConfigurationDelegate : Finished Spring Data repository scanning in 85 ms. Found 5 JPA repository interfaces.
+2025-12-27T08:55:03.623Z  INFO 624 --- [main] o.hibernate.jpa.internal.util.LogHelper  : HHH000204: Processing PersistenceUnitInfo [name: default]
+2025-12-27T08:55:03.693Z  INFO 624 --- [main] org.hibernate.Version                    : HHH000412: Hibernate ORM core version 6.6.36.Final
+2025-12-27T08:55:03.715Z  INFO 624 --- [main] o.h.c.internal.RegionFactoryInitiator    : HHH000026: Second-level cache disabled
+2025-12-27T08:55:04.014Z  INFO 624 --- [main] o.s.o.j.p.SpringPersistenceUnitInfo      : No LoadTimeWeaver setup: ignoring JPA class transformer
+2025-12-27T08:55:04.036Z  INFO 624 --- [main] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Starting...
+2025-12-27T08:55:04.214Z  INFO 624 --- [main] com.zaxxer.hikari.pool.HikariPool        : HikariPool-1 - Added connection com.mysql.cj.jdbc.ConnectionImpl@2807cf3
+2025-12-27T08:55:04.216Z  INFO 624 --- [main] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Start completed.
+2025-12-27T08:55:04.234Z  WARN 624 --- [main] org.hibernate.orm.deprecation            : HHH90000025: MySQL8Dialect does not need to be specified explicitly using 'hibernate.dialect' (remove the property setting and it will be selected by default)
+2025-12-27T08:55:04.236Z  WARN 624 --- [main] org.hibernate.orm.deprecation            : HHH90000026: MySQL8Dialect has been deprecated; use org.hibernate.dialect.MySQLDialect instead
+2025-12-27T08:55:04.252Z  INFO 624 --- [main] org.hibernate.orm.connections.pooling    : HHH10001005: Database info:
+	Database JDBC URL [Connecting through datasource 'HikariDataSource (HikariPool-1)']
+	Database driver: undefined/unknown
+	Database version: 8.0
+	Autocommit mode: undefined/unknown
+	Isolation level: undefined/unknown
+	Minimum pool size: undefined/unknown
+	Maximum pool size: undefined/unknown
+2025-12-27T08:55:05.236Z  INFO 624 --- [main] o.h.e.t.j.p.i.JtaPlatformInitiator       : HHH000489: No JTA platform available (set 'hibernate.transaction.jta.platform' to enable JTA platform integration)
+2025-12-27T08:55:05.446Z  INFO 624 --- [main] j.LocalContainerEntityManagerFactoryBean : Initialized JPA EntityManagerFactory for persistence unit 'default'
+2025-12-27T08:55:06.177Z  INFO 624 --- [main] o.s.d.j.r.query.QueryEnhancerFactory     : Hibernate is in classpath; If applicable, HQL parser will be used.
+2025-12-27T08:55:07.992Z  WARN 624 --- [main] JpaBaseConfiguration$JpaWebConfiguration : spring.jpa.open-in-view is enabled by default. Therefore, database queries may be performed during view rendering. Explicitly configure spring.jpa.open-in-view to disable this warning
+2025-12-27T08:55:09.471Z  INFO 624 --- [main] o.s.b.t.m.w.SpringBootMockServletContext : Initializing Spring TestDispatcherServlet ''
+2025-12-27T08:55:09.472Z  INFO 624 --- [main] o.s.t.web.servlet.TestDispatcherServlet  : Initializing Servlet ''
+2025-12-27T08:55:09.474Z  INFO 624 --- [main] o.s.t.web.servlet.TestDispatcherServlet  : Completed initialization in 1 ms
+2025-12-27T08:55:09.571Z  INFO 624 --- [main] c.e.springapp.SpringappApplicationTests  : Started SpringappApplicationTests in 8.285 seconds (process running for 9.864)
+2025-12-27T08:55:10.876Z  WARN 624 --- [main] .w.s.m.s.DefaultHandlerExceptionResolver : Resolved [org.springframework.http.converter.HttpMessageNotReadableException: Required request body is missing: public org.springframework.http.ResponseEntity<?> com.examly.springapp.controller.CategoryController.createC(com.examly.springapp.model.Category)]
+2025-12-27T08:55:10.891Z  INFO 624 --- [main] com.examly.springapp.aop.LoggingAspect   : Hiih
+2025-12-27T08:55:10.992Z  INFO 624 --- [main] com.examly.springapp.aop.LoggingAspect   : Hello
+2025-12-27T08:55:11.094Z  INFO 624 --- [main] com.examly.springapp.aop.LoggingAspect   : Hiih
+2025-12-27T08:55:11.125Z  INFO 624 --- [main] com.examly.springapp.aop.LoggingAspect   : Hello
+2025-12-27T08:55:11.160Z  INFO 624 --- [main] com.examly.springapp.aop.LoggingAspect   : Hiih
+2025-12-27T08:55:11.165Z  INFO 624 --- [main] com.examly.springapp.aop.LoggingAspect   : Hello
+2025-12-27T08:55:11.173Z  INFO 624 --- [main] com.examly.springapp.aop.LoggingAspect   : Hiih
+2025-12-27T08:55:11.181Z  INFO 624 --- [main] com.examly.springapp.aop.LoggingAspect   : Hello
+2025-12-27T08:55:11.187Z  INFO 624 --- [main] com.examly.springapp.aop.LoggingAspect   : Hiih
+2025-12-27T08:55:11.224Z  INFO 624 --- [main] com.examly.springapp.aop.LoggingAspect   : Hello
+2025-12-27T08:55:11.231Z  INFO 624 --- [main] com.examly.springapp.aop.LoggingAspect   : Hiih
+2025-12-27T08:55:11.237Z  INFO 624 --- [main] com.examly.springapp.aop.LoggingAspect   : Hello
+2025-12-27T08:55:11.240Z  WARN 624 --- [main] ration$PageModule$WarningLoggingModifier : Serializing PageImpl instances as-is is not supported, meaning that there is no guarantee about the stability of the resulting JSON structure!
+	For a stable JSON structure, please use Spring Data's PagedModel (globally via @EnableSpringDataWebSupport(pageSerializationMode = VIA_DTO))
+	or Spring HATEOAS and Spring Data's PagedResourcesAssembler as documented in https://docs.spring.io/spring-data/commons/reference/repositories/core-extensions.html#core.web.pageables.
+
+2025-12-27T08:55:11.252Z  INFO 624 --- [main] com.examly.springapp.aop.LoggingAspect   : Hiih
+2025-12-27T08:55:11.277Z  INFO 624 --- [main] com.examly.springapp.aop.LoggingAspect   : Hello
+2025-12-27T08:55:11.284Z  INFO 624 --- [main] com.examly.springapp.aop.LoggingAspect   : Hiih
+2025-12-27T08:55:11.287Z  INFO 624 --- [main] com.examly.springapp.aop.LoggingAspect   : Hello
+2025-12-27T08:55:11.295Z  INFO 624 --- [main] com.examly.springapp.aop.LoggingAspect   : Hiih
+2025-12-27T08:55:11.298Z  INFO 624 --- [main] com.examly.springapp.aop.LoggingAspect   : Hello
+2025-12-27T08:55:11.303Z  INFO 624 --- [main] com.examly.springapp.aop.LoggingAspect   : Hiih
+2025-12-27T08:55:11.306Z  INFO 624 --- [main] com.examly.springapp.aop.LoggingAspect   : Hello
+2025-12-27T08:55:11.311Z  INFO 624 --- [main] com.examly.springapp.aop.LoggingAspect   : Hiih
+2025-12-27T08:55:11.313Z  INFO 624 --- [main] com.examly.springapp.aop.LoggingAspect   : Hello
+2025-12-27T08:55:11.321Z  INFO 624 --- [main] com.examly.springapp.aop.LoggingAspect   : Hiih
+2025-12-27T08:55:11.326Z  INFO 624 --- [main] com.examly.springapp.aop.LoggingAspect   : Hello
+2025-12-27T08:55:11.334Z  INFO 624 --- [main] com.examly.springapp.aop.LoggingAspect   : Hiih
+2025-12-27T08:55:11.341Z  INFO 624 --- [main] com.examly.springapp.aop.LoggingAspect   : Hello
+2025-12-27T08:55:11.347Z  INFO 624 --- [main] com.examly.springapp.aop.LoggingAspect   : Hiih
+2025-12-27T08:55:11.349Z  INFO 624 --- [main] com.examly.springapp.aop.LoggingAspect   : Hello
+2025-12-27T08:55:11.355Z  INFO 624 --- [main] com.examly.springapp.aop.LoggingAspect   : Hiih
+2025-12-27T08:55:11.363Z  INFO 624 --- [main] com.examly.springapp.aop.LoggingAspect   : Hello
+2025-12-27T08:55:11.372Z  INFO 624 --- [main] com.examly.springapp.aop.LoggingAspect   : Hiih
+2025-12-27T08:55:11.376Z  INFO 624 --- [main] com.examly.springapp.aop.LoggingAspect   : Hello
+2025-12-27T08:55:11.381Z  INFO 624 --- [main] com.examly.springapp.aop.LoggingAspect   : Hiih
+2025-12-27T08:55:11.384Z  INFO 624 --- [main] com.examly.springapp.aop.LoggingAspect   : Hello
+2025-12-27T08:55:11.389Z  INFO 624 --- [main] com.examly.springapp.aop.LoggingAspect   : Hiih
+2025-12-27T08:55:11.391Z  INFO 624 --- [main] com.examly.springapp.aop.LoggingAspect   : Hello
+2025-12-27T08:55:11.396Z  INFO 624 --- [main] com.examly.springapp.aop.LoggingAspect   : Hiih
+2025-12-27T08:55:11.406Z  INFO 624 --- [main] com.examly.springapp.aop.LoggingAspect   : Hello
+2025-12-27T08:55:11.415Z  INFO 624 --- [main] com.examly.springapp.aop.LoggingAspect   : Hiih
+2025-12-27T08:55:11.425Z  INFO 624 --- [main] com.examly.springapp.aop.LoggingAspect   : Hello
+2025-12-27T08:55:11.431Z  INFO 624 --- [main] com.examly.springapp.aop.LoggingAspect   : Hiih
+2025-12-27T08:55:11.435Z  INFO 624 --- [main] com.examly.springapp.aop.LoggingAspect   : Hello
+2025-12-27T08:55:11.440Z  INFO 624 --- [main] com.examly.springapp.aop.LoggingAspect   : Hiih
+2025-12-27T08:55:11.443Z  INFO 624 --- [main] com.examly.springapp.aop.LoggingAspect   : Hello
+2025-12-27T08:55:11.447Z  INFO 624 --- [main] com.examly.springapp.aop.LoggingAspect   : Hiih
+2025-12-27T08:55:11.449Z  INFO 624 --- [main] com.examly.springapp.aop.LoggingAspect   : Hello
+2025-12-27T08:55:11.454Z  INFO 624 --- [main] com.examly.springapp.aop.LoggingAspect   : Hiih
+2025-12-27T08:55:11.458Z  INFO 624 --- [main] com.examly.springapp.aop.LoggingAspect   : Hello
+2025-12-27T08:55:11.462Z  INFO 624 --- [main] com.examly.springapp.aop.LoggingAspect   : Hiih
+2025-12-27T08:55:11.464Z  INFO 624 --- [main] com.examly.springapp.aop.LoggingAspect   : Hello
+2025-12-27T08:55:11.513Z  INFO 624 --- [SpringApplicationShutdownHook] j.LocalContainerEntityManagerFactoryBean : Closing JPA EntityManagerFactory for persistence unit 'default'
+2025-12-27T08:55:11.514Z  INFO 624 --- [SpringApplicationShutdownHook] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Shutdown initiated...
+2025-12-27T08:55:11.520Z  INFO 624 --- [SpringApplicationShutdownHook] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Shutdown completed.
+2025-12-27T09:23:34.713Z  INFO 10492 --- [main] c.e.springapp.SpringappApplicationTests  : Starting SpringappApplicationTests using Java 17.0.17 with PID 10492 (started by coder in /home/coder/project/workspace/springapp)
+2025-12-27T09:23:34.714Z  INFO 10492 --- [main] c.e.springapp.SpringappApplicationTests  : No active profile set, falling back to 1 default profile: "default"
+2025-12-27T09:23:35.229Z  INFO 10492 --- [main] .s.d.r.c.RepositoryConfigurationDelegate : Bootstrapping Spring Data JPA repositories in DEFAULT mode.
+2025-12-27T09:23:35.280Z  INFO 10492 --- [main] .s.d.r.c.RepositoryConfigurationDelegate : Finished Spring Data repository scanning in 44 ms. Found 5 JPA repository interfaces.
+2025-12-27T09:23:35.666Z  INFO 10492 --- [main] o.hibernate.jpa.internal.util.LogHelper  : HHH000204: Processing PersistenceUnitInfo [name: default]
+2025-12-27T09:23:35.696Z  INFO 10492 --- [main] org.hibernate.Version                    : HHH000412: Hibernate ORM core version 6.6.36.Final
+2025-12-27T09:23:35.718Z  INFO 10492 --- [main] o.h.c.internal.RegionFactoryInitiator    : HHH000026: Second-level cache disabled
+2025-12-27T09:23:35.919Z  INFO 10492 --- [main] o.s.o.j.p.SpringPersistenceUnitInfo      : No LoadTimeWeaver setup: ignoring JPA class transformer
+2025-12-27T09:23:35.939Z  INFO 10492 --- [main] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Starting...
+2025-12-27T09:23:36.061Z  INFO 10492 --- [main] com.zaxxer.hikari.pool.HikariPool        : HikariPool-1 - Added connection com.mysql.cj.jdbc.ConnectionImpl@5f6a8efe
+2025-12-27T09:23:36.062Z  INFO 10492 --- [main] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Start completed.
+2025-12-27T09:23:36.077Z  WARN 10492 --- [main] org.hibernate.orm.deprecation            : HHH90000025: MySQL8Dialect does not need to be specified explicitly using 'hibernate.dialect' (remove the property setting and it will be selected by default)
+2025-12-27T09:23:36.078Z  WARN 10492 --- [main] org.hibernate.orm.deprecation            : HHH90000026: MySQL8Dialect has been deprecated; use org.hibernate.dialect.MySQLDialect instead
+2025-12-27T09:23:36.093Z  INFO 10492 --- [main] org.hibernate.orm.connections.pooling    : HHH10001005: Database info:
+	Database JDBC URL [Connecting through datasource 'HikariDataSource (HikariPool-1)']
+	Database driver: undefined/unknown
+	Database version: 8.0
+	Autocommit mode: undefined/unknown
+	Isolation level: undefined/unknown
+	Minimum pool size: undefined/unknown
+	Maximum pool size: undefined/unknown
+2025-12-27T09:23:36.694Z  INFO 10492 --- [main] o.h.e.t.j.p.i.JtaPlatformInitiator       : HHH000489: No JTA platform available (set 'hibernate.transaction.jta.platform' to enable JTA platform integration)
+2025-12-27T09:23:36.948Z  INFO 10492 --- [main] j.LocalContainerEntityManagerFactoryBean : Initialized JPA EntityManagerFactory for persistence unit 'default'
+2025-12-27T09:23:37.301Z  INFO 10492 --- [main] o.s.d.j.r.query.QueryEnhancerFactory     : Hibernate is in classpath; If applicable, HQL parser will be used.
+2025-12-27T09:23:37.756Z  WARN 10492 --- [main] JpaBaseConfiguration$JpaWebConfiguration : spring.jpa.open-in-view is enabled by default. Therefore, database queries may be performed during view rendering. Explicitly configure spring.jpa.open-in-view to disable this warning
+2025-12-27T09:23:38.157Z  INFO 10492 --- [main] o.s.b.t.m.w.SpringBootMockServletContext : Initializing Spring TestDispatcherServlet ''
+2025-12-27T09:23:38.157Z  INFO 10492 --- [main] o.s.t.web.servlet.TestDispatcherServlet  : Initializing Servlet ''
+2025-12-27T09:23:38.158Z  INFO 10492 --- [main] o.s.t.web.servlet.TestDispatcherServlet  : Completed initialization in 1 ms
+2025-12-27T09:23:38.181Z  INFO 10492 --- [main] c.e.springapp.SpringappApplicationTests  : Started SpringappApplicationTests in 3.707 seconds (process running for 4.466)
+2025-12-27T09:23:38.751Z  WARN 10492 --- [main] .w.s.m.s.DefaultHandlerExceptionResolver : Resolved [org.springframework.http.converter.HttpMessageNotReadableException: Required request body is missing: public org.springframework.http.ResponseEntity<?> com.examly.springapp.controller.CategoryController.createC(com.examly.springapp.model.Category)]
+2025-12-27T09:23:38.781Z  INFO 10492 --- [main] com.examly.springapp.aop.LoggingAspect   : Hiih
+2025-12-27T09:23:38.863Z  INFO 10492 --- [main] com.examly.springapp.aop.LoggingAspect   : Hello
+2025-12-27T09:23:38.942Z  INFO 10492 --- [main] com.examly.springapp.aop.LoggingAspect   : Hiih
+2025-12-27T09:23:38.973Z  INFO 10492 --- [main] com.examly.springapp.aop.LoggingAspect   : Hello
+2025-12-27T09:23:39.007Z  INFO 10492 --- [main] com.examly.springapp.aop.LoggingAspect   : Hiih
+2025-12-27T09:23:39.012Z  INFO 10492 --- [main] com.examly.springapp.aop.LoggingAspect   : Hello
+2025-12-27T09:23:39.021Z  INFO 10492 --- [main] com.examly.springapp.aop.LoggingAspect   : Hiih
+2025-12-27T09:23:39.031Z  INFO 10492 --- [main] com.examly.springapp.aop.LoggingAspect   : Hello
+2025-12-27T09:23:39.037Z  INFO 10492 --- [main] com.examly.springapp.aop.LoggingAspect   : Hiih
+2025-12-27T09:23:39.070Z  INFO 10492 --- [main] com.examly.springapp.aop.LoggingAspect   : Hello
+2025-12-27T09:23:39.076Z  INFO 10492 --- [main] com.examly.springapp.aop.LoggingAspect   : Hiih
+2025-12-27T09:23:39.082Z  INFO 10492 --- [main] com.examly.springapp.aop.LoggingAspect   : Hello
+2025-12-27T09:23:39.085Z  WARN 10492 --- [main] ration$PageModule$WarningLoggingModifier : Serializing PageImpl instances as-is is not supported, meaning that there is no guarantee about the stability of the resulting JSON structure!
+	For a stable JSON structure, please use Spring Data's PagedModel (globally via @EnableSpringDataWebSupport(pageSerializationMode = VIA_DTO))
+	or Spring HATEOAS and Spring Data's PagedResourcesAssembler as documented in https://docs.spring.io/spring-data/commons/reference/repositories/core-extensions.html#core.web.pageables.
+
+2025-12-27T09:23:39.098Z  INFO 10492 --- [main] com.examly.springapp.aop.LoggingAspect   : Hiih
+2025-12-27T09:23:39.104Z  INFO 10492 --- [main] com.examly.springapp.aop.LoggingAspect   : Hello
+2025-12-27T09:23:39.110Z  INFO 10492 --- [main] com.examly.springapp.aop.LoggingAspect   : Hiih
+2025-12-27T09:23:39.114Z  INFO 10492 --- [main] com.examly.springapp.aop.LoggingAspect   : Hello
+2025-12-27T09:23:39.122Z  INFO 10492 --- [main] com.examly.springapp.aop.LoggingAspect   : Hiih
+2025-12-27T09:23:39.125Z  INFO 10492 --- [main] com.examly.springapp.aop.LoggingAspect   : Hello
+2025-12-27T09:23:39.130Z  INFO 10492 --- [main] com.examly.springapp.aop.LoggingAspect   : Hiih
+2025-12-27T09:23:39.134Z  INFO 10492 --- [main] com.examly.springapp.aop.LoggingAspect   : Hello
+2025-12-27T09:23:39.139Z  INFO 10492 --- [main] com.examly.springapp.aop.LoggingAspect   : Hiih
+2025-12-27T09:23:39.142Z  INFO 10492 --- [main] com.examly.springapp.aop.LoggingAspect   : Hello
+2025-12-27T09:23:39.151Z  INFO 10492 --- [main] com.examly.springapp.aop.LoggingAspect   : Hiih
+2025-12-27T09:23:39.156Z  INFO 10492 --- [main] com.examly.springapp.aop.LoggingAspect   : Hello
+2025-12-27T09:23:39.165Z  INFO 10492 --- [main] com.examly.springapp.aop.LoggingAspect   : Hiih
+2025-12-27T09:23:39.174Z  INFO 10492 --- [main] com.examly.springapp.aop.LoggingAspect   : Hello
+2025-12-27T09:23:39.182Z  INFO 10492 --- [main] com.examly.springapp.aop.LoggingAspect   : Hiih
+2025-12-27T09:23:39.186Z  INFO 10492 --- [main] com.examly.springapp.aop.LoggingAspect   : Hello
+2025-12-27T09:23:39.193Z  INFO 10492 --- [main] com.examly.springapp.aop.LoggingAspect   : Hiih
+2025-12-27T09:23:39.204Z  INFO 10492 --- [main] com.examly.springapp.aop.LoggingAspect   : Hello
+2025-12-27T09:23:39.212Z  INFO 10492 --- [main] com.examly.springapp.aop.LoggingAspect   : Hiih
+2025-12-27T09:23:39.216Z  INFO 10492 --- [main] com.examly.springapp.aop.LoggingAspect   : Hello
+2025-12-27T09:23:39.223Z  INFO 10492 --- [main] com.examly.springapp.aop.LoggingAspect   : Hiih
+2025-12-27T09:23:39.227Z  INFO 10492 --- [main] com.examly.springapp.aop.LoggingAspect   : Hello
+2025-12-27T09:23:39.233Z  INFO 10492 --- [main] com.examly.springapp.aop.LoggingAspect   : Hiih
+2025-12-27T09:23:39.236Z  INFO 10492 --- [main] com.examly.springapp.aop.LoggingAspect   : Hello
+2025-12-27T09:23:39.242Z  INFO 10492 --- [main] com.examly.springapp.aop.LoggingAspect   : Hiih
+2025-12-27T09:23:39.254Z  INFO 10492 --- [main] com.examly.springapp.aop.LoggingAspect   : Hello
+2025-12-27T09:23:39.263Z  INFO 10492 --- [main] com.examly.springapp.aop.LoggingAspect   : Hiih
+2025-12-27T09:23:39.274Z  INFO 10492 --- [main] com.examly.springapp.aop.LoggingAspect   : Hello
+2025-12-27T09:23:39.280Z  INFO 10492 --- [main] com.examly.springapp.aop.LoggingAspect   : Hiih
+2025-12-27T09:23:39.286Z  INFO 10492 --- [main] com.examly.springapp.aop.LoggingAspect   : Hello
+2025-12-27T09:23:39.293Z  INFO 10492 --- [main] com.examly.springapp.aop.LoggingAspect   : Hiih
+2025-12-27T09:23:39.297Z  INFO 10492 --- [main] com.examly.springapp.aop.LoggingAspect   : Hello
+2025-12-27T09:23:39.303Z  INFO 10492 --- [main] com.examly.springapp.aop.LoggingAspect   : Hiih
+2025-12-27T09:23:39.305Z  INFO 10492 --- [main] com.examly.springapp.aop.LoggingAspect   : Hello
+2025-12-27T09:23:39.312Z  INFO 10492 --- [main] com.examly.springapp.aop.LoggingAspect   : Hiih
+2025-12-27T09:23:39.316Z  INFO 10492 --- [main] com.examly.springapp.aop.LoggingAspect   : Hello
+2025-12-27T09:23:39.322Z  INFO 10492 --- [main] com.examly.springapp.aop.LoggingAspect   : Hiih
+2025-12-27T09:23:39.324Z  INFO 10492 --- [main] com.examly.springapp.aop.LoggingAspect   : Hello
+2025-12-27T09:23:39.378Z  INFO 10492 --- [SpringApplicationShutdownHook] j.LocalContainerEntityManagerFactoryBean : Closing JPA EntityManagerFactory for persistence unit 'default'
+2025-12-27T09:23:39.380Z  INFO 10492 --- [SpringApplicationShutdownHook] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Shutdown initiated...
+2025-12-27T09:23:39.385Z  INFO 10492 --- [SpringApplicationShutdownHook] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Shutdown completed.
+2025-12-27T09:30:46.725Z  INFO 13036 --- [main] c.e.springapp.SpringappApplicationTests  : Starting SpringappApplicationTests using Java 17.0.17 with PID 13036 (started by coder in /home/coder/project/workspace/springapp)
+2025-12-27T09:30:46.727Z  INFO 13036 --- [main] c.e.springapp.SpringappApplicationTests  : No active profile set, falling back to 1 default profile: "default"
+2025-12-27T09:30:47.244Z  INFO 13036 --- [main] .s.d.r.c.RepositoryConfigurationDelegate : Bootstrapping Spring Data JPA repositories in DEFAULT mode.
+2025-12-27T09:30:47.295Z  INFO 13036 --- [main] .s.d.r.c.RepositoryConfigurationDelegate : Finished Spring Data repository scanning in 43 ms. Found 5 JPA repository interfaces.
+2025-12-27T09:30:47.748Z  INFO 13036 --- [main] o.hibernate.jpa.internal.util.LogHelper  : HHH000204: Processing PersistenceUnitInfo [name: default]
+2025-12-27T09:30:47.778Z  INFO 13036 --- [main] org.hibernate.Version                    : HHH000412: Hibernate ORM core version 6.6.36.Final
+2025-12-27T09:30:47.800Z  INFO 13036 --- [main] o.h.c.internal.RegionFactoryInitiator    : HHH000026: Second-level cache disabled
+2025-12-27T09:30:47.986Z  INFO 13036 --- [main] o.s.o.j.p.SpringPersistenceUnitInfo      : No LoadTimeWeaver setup: ignoring JPA class transformer
+2025-12-27T09:30:48.006Z  INFO 13036 --- [main] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Starting...
+2025-12-27T09:30:48.129Z  INFO 13036 --- [main] com.zaxxer.hikari.pool.HikariPool        : HikariPool-1 - Added connection com.mysql.cj.jdbc.ConnectionImpl@2807cf3
+2025-12-27T09:30:48.131Z  INFO 13036 --- [main] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Start completed.
+2025-12-27T09:30:48.147Z  WARN 13036 --- [main] org.hibernate.orm.deprecation            : HHH90000025: MySQL8Dialect does not need to be specified explicitly using 'hibernate.dialect' (remove the property setting and it will be selected by default)
+2025-12-27T09:30:48.149Z  WARN 13036 --- [main] org.hibernate.orm.deprecation            : HHH90000026: MySQL8Dialect has been deprecated; use org.hibernate.dialect.MySQLDialect instead
+2025-12-27T09:30:48.164Z  INFO 13036 --- [main] org.hibernate.orm.connections.pooling    : HHH10001005: Database info:
+	Database JDBC URL [Connecting through datasource 'HikariDataSource (HikariPool-1)']
+	Database driver: undefined/unknown
+	Database version: 8.0
+	Autocommit mode: undefined/unknown
+	Isolation level: undefined/unknown
+	Minimum pool size: undefined/unknown
+	Maximum pool size: undefined/unknown
+2025-12-27T09:30:48.760Z  INFO 13036 --- [main] o.h.e.t.j.p.i.JtaPlatformInitiator       : HHH000489: No JTA platform available (set 'hibernate.transaction.jta.platform' to enable JTA platform integration)
+2025-12-27T09:30:48.986Z  INFO 13036 --- [main] j.LocalContainerEntityManagerFactoryBean : Initialized JPA EntityManagerFactory for persistence unit 'default'
+2025-12-27T09:30:49.339Z  INFO 13036 --- [main] o.s.d.j.r.query.QueryEnhancerFactory     : Hibernate is in classpath; If applicable, HQL parser will be used.
+2025-12-27T09:30:49.833Z  WARN 13036 --- [main] JpaBaseConfiguration$JpaWebConfiguration : spring.jpa.open-in-view is enabled by default. Therefore, database queries may be performed during view rendering. Explicitly configure spring.jpa.open-in-view to disable this warning
+2025-12-27T09:30:50.222Z  INFO 13036 --- [main] o.s.b.t.m.w.SpringBootMockServletContext : Initializing Spring TestDispatcherServlet ''
+2025-12-27T09:30:50.223Z  INFO 13036 --- [main] o.s.t.web.servlet.TestDispatcherServlet  : Initializing Servlet ''
+2025-12-27T09:30:50.224Z  INFO 13036 --- [main] o.s.t.web.servlet.TestDispatcherServlet  : Completed initialization in 1 ms
+2025-12-27T09:30:50.249Z  INFO 13036 --- [main] c.e.springapp.SpringappApplicationTests  : Started SpringappApplicationTests in 3.778 seconds (process running for 4.627)
+2025-12-27T09:30:50.877Z  WARN 13036 --- [main] .w.s.m.s.DefaultHandlerExceptionResolver : Resolved [org.springframework.http.converter.HttpMessageNotReadableException: Required request body is missing: public org.springframework.http.ResponseEntity<?> com.examly.springapp.controller.CategoryController.createC(com.examly.springapp.model.Category)]
+2025-12-27T09:30:50.892Z  INFO 13036 --- [main] com.examly.springapp.aop.LoggingAspect   : Hiih
+2025-12-27T09:30:50.983Z  INFO 13036 --- [main] com.examly.springapp.aop.LoggingAspect   : Hello
+2025-12-27T09:30:51.066Z  INFO 13036 --- [main] com.examly.springapp.aop.LoggingAspect   : Hiih
+2025-12-27T09:30:51.097Z  INFO 13036 --- [main] com.examly.springapp.aop.LoggingAspect   : Hello
+2025-12-27T09:30:51.132Z  INFO 13036 --- [main] com.examly.springapp.aop.LoggingAspect   : Hiih
+2025-12-27T09:30:51.137Z  INFO 13036 --- [main] com.examly.springapp.aop.LoggingAspect   : Hello
+2025-12-27T09:30:51.145Z  INFO 13036 --- [main] com.examly.springapp.aop.LoggingAspect   : Hiih
+2025-12-27T09:30:51.153Z  INFO 13036 --- [main] com.examly.springapp.aop.LoggingAspect   : Hello
+2025-12-27T09:30:51.160Z  INFO 13036 --- [main] com.examly.springapp.aop.LoggingAspect   : Hiih
+2025-12-27T09:30:51.196Z  INFO 13036 --- [main] com.examly.springapp.aop.LoggingAspect   : Hello
+2025-12-27T09:30:51.202Z  INFO 13036 --- [main] com.examly.springapp.aop.LoggingAspect   : Hiih
+2025-12-27T09:30:51.210Z  INFO 13036 --- [main] com.examly.springapp.aop.LoggingAspect   : Hello
+2025-12-27T09:30:51.213Z  WARN 13036 --- [main] ration$PageModule$WarningLoggingModifier : Serializing PageImpl instances as-is is not supported, meaning that there is no guarantee about the stability of the resulting JSON structure!
+	For a stable JSON structure, please use Spring Data's PagedModel (globally via @EnableSpringDataWebSupport(pageSerializationMode = VIA_DTO))
+	or Spring HATEOAS and Spring Data's PagedResourcesAssembler as documented in https://docs.spring.io/spring-data/commons/reference/repositories/core-extensions.html#core.web.pageables.
+
+2025-12-27T09:30:51.229Z  INFO 13036 --- [main] com.examly.springapp.aop.LoggingAspect   : Hiih
+2025-12-27T09:30:51.236Z  INFO 13036 --- [main] com.examly.springapp.aop.LoggingAspect   : Hello
+2025-12-27T09:30:51.243Z  INFO 13036 --- [main] com.examly.springapp.aop.LoggingAspect   : Hiih
+2025-12-27T09:30:51.246Z  INFO 13036 --- [main] com.examly.springapp.aop.LoggingAspect   : Hello
+2025-12-27T09:30:51.256Z  INFO 13036 --- [main] com.examly.springapp.aop.LoggingAspect   : Hiih
+2025-12-27T09:30:51.259Z  INFO 13036 --- [main] com.examly.springapp.aop.LoggingAspect   : Hello
+2025-12-27T09:30:51.266Z  INFO 13036 --- [main] com.examly.springapp.aop.LoggingAspect   : Hiih
+2025-12-27T09:30:51.270Z  INFO 13036 --- [main] com.examly.springapp.aop.LoggingAspect   : Hello
+2025-12-27T09:30:51.277Z  INFO 13036 --- [main] com.examly.springapp.aop.LoggingAspect   : Hiih
+2025-12-27T09:30:51.280Z  INFO 13036 --- [main] com.examly.springapp.aop.LoggingAspect   : Hello
+2025-12-27T09:30:51.289Z  INFO 13036 --- [main] com.examly.springapp.aop.LoggingAspect   : Hiih
+2025-12-27T09:30:51.294Z  INFO 13036 --- [main] com.examly.springapp.aop.LoggingAspect   : Hello
+2025-12-27T09:30:51.302Z  INFO 13036 --- [main] com.examly.springapp.aop.LoggingAspect   : Hiih
+2025-12-27T09:30:51.311Z  INFO 13036 --- [main] com.examly.springapp.aop.LoggingAspect   : Hello
+2025-12-27T09:30:51.317Z  INFO 13036 --- [main] com.examly.springapp.aop.LoggingAspect   : Hiih
+2025-12-27T09:30:51.320Z  INFO 13036 --- [main] com.examly.springapp.aop.LoggingAspect   : Hello
+2025-12-27T09:30:51.326Z  INFO 13036 --- [main] com.examly.springapp.aop.LoggingAspect   : Hiih
+2025-12-27T09:30:51.336Z  INFO 13036 --- [main] com.examly.springapp.aop.LoggingAspect   : Hello
+2025-12-27T09:30:51.342Z  INFO 13036 --- [main] com.examly.springapp.aop.LoggingAspect   : Hiih
+2025-12-27T09:30:51.347Z  INFO 13036 --- [main] com.examly.springapp.aop.LoggingAspect   : Hello
+2025-12-27T09:30:51.353Z  INFO 13036 --- [main] com.examly.springapp.aop.LoggingAspect   : Hiih
+2025-12-27T09:30:51.356Z  INFO 13036 --- [main] com.examly.springapp.aop.LoggingAspect   : Hello
+2025-12-27T09:30:51.362Z  INFO 13036 --- [main] com.examly.springapp.aop.LoggingAspect   : Hiih
+2025-12-27T09:30:51.365Z  INFO 13036 --- [main] com.examly.springapp.aop.LoggingAspect   : Hello
+2025-12-27T09:30:51.371Z  INFO 13036 --- [main] com.examly.springapp.aop.LoggingAspect   : Hiih
+2025-12-27T09:30:51.382Z  INFO 13036 --- [main] com.examly.springapp.aop.LoggingAspect   : Hello
+2025-12-27T09:30:51.391Z  INFO 13036 --- [main] com.examly.springapp.aop.LoggingAspect   : Hiih
+2025-12-27T09:30:51.400Z  INFO 13036 --- [main] com.examly.springapp.aop.LoggingAspect   : Hello
+2025-12-27T09:30:51.405Z  INFO 13036 --- [main] com.examly.springapp.aop.LoggingAspect   : Hiih
+2025-12-27T09:30:51.410Z  INFO 13036 --- [main] com.examly.springapp.aop.LoggingAspect   : Hello
+2025-12-27T09:30:51.416Z  INFO 13036 --- [main] com.examly.springapp.aop.LoggingAspect   : Hiih
+2025-12-27T09:30:51.419Z  INFO 13036 --- [main] com.examly.springapp.aop.LoggingAspect   : Hello
+2025-12-27T09:30:51.424Z  INFO 13036 --- [main] com.examly.springapp.aop.LoggingAspect   : Hiih
+2025-12-27T09:30:51.426Z  INFO 13036 --- [main] com.examly.springapp.aop.LoggingAspect   : Hello
+2025-12-27T09:30:51.433Z  INFO 13036 --- [main] com.examly.springapp.aop.LoggingAspect   : Hiih
+2025-12-27T09:30:51.437Z  INFO 13036 --- [main] com.examly.springapp.aop.LoggingAspect   : Hello
+2025-12-27T09:30:51.442Z  INFO 13036 --- [main] com.examly.springapp.aop.LoggingAspect   : Hiih
+2025-12-27T09:30:51.444Z  INFO 13036 --- [main] com.examly.springapp.aop.LoggingAspect   : Hello
+2025-12-27T09:30:51.493Z  INFO 13036 --- [SpringApplicationShutdownHook] j.LocalContainerEntityManagerFactoryBean : Closing JPA EntityManagerFactory for persistence unit 'default'
+2025-12-27T09:30:51.495Z  INFO 13036 --- [SpringApplicationShutdownHook] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Shutdown initiated...
+2025-12-27T09:30:51.500Z  INFO 13036 --- [SpringApplicationShutdownHook] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Shutdown completed.
